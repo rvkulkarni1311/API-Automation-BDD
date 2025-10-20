@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="cucumber.Options.TestRunner" time="0.158" tests="1" errors="1" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Volumes/D Drive/Automation_Repo/API-BDD-Cucumber/target/test-classes:/Volumes/D Drive/Automation_Repo/API-BDD-Cucumber/target/classes:/Users/radhikakulkarni/.m2/repository/io/rest-assured/rest-assured/5.5.6/rest-assured-5.5.6.jar:/Users/radhikakulkarni/.m2/repository/org/apache/groovy/groovy/4.0.22/groovy-4.0.22.jar:/Users/radhikakulkarni/.m2/repository/org/apache/groovy/groovy-xml/4.0.22/groovy-xml-4.0.22.jar:/Users/radhikakulkarni/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/radhikakulkarni/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/radhikakulkarni/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/radhikakulkarni/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/radhikakulkarni/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/radhikakulkarni/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/radhikakulkarni/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/radhikakulkarni/.m2/repository/io/rest-assured/json-path/5.5.6/json-path-5.5.6.jar:/Users/radhikakulkarni/.m2/repository/org/apache/groovy/groovy-json/4.0.22/groovy-json-4.0.22.jar:/Users/radhikakulkarni/.m2/repository/io/rest-assured/rest-assured-common/5.5.6/rest-assured-common-5.5.6.jar:/Users/radhikakulkarni/.m2/repository/io/rest-assured/xml-path/5.5.6/xml-path-5.5.6.jar:/Users/radhikakulkarni/.m2/repository/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar:/Users/radhikakulkarni/.m2/repository/tools/jackson/core/jackson-databind/3.0.0/jackson-databind-3.0.0.jar:/Users/radhikakulkarni/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar:/Users/radhikakulkarni/.m2/repository/tools/jackson/core/jackson-core/3.0.0/jackson-core-3.0.0.jar:/Users/radhikakulkarni/.m2/repository/org/apache/poi/poi-ooxml/5.2.3/poi-ooxml-5.2.3.jar:/Users/radhikakulkarni/.m2/repository/org/apache/poi/poi/5.2.3/poi-5.2.3.jar:/Users/radhikakulkarni/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar:/Users/radhikakulkarni/.m2/repository/com/zaxxer/SparseBitSet/1.2/SparseBitSet-1.2.jar:/Users/radhikakulkarni/.m2/repository/org/apache/poi/poi-ooxml-lite/5.2.3/poi-ooxml-lite-5.2.3.jar:/Users/radhikakulkarni/.m2/repository/org/apache/xmlbeans/xmlbeans/5.1.1/xmlbeans-5.1.1.jar:/Users/radhikakulkarni/.m2/repository/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar:/Users/radhikakulkarni/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar:/Users/radhikakulkarni/.m2/repository/com/github/virtuald/curvesapi/1.07/curvesapi-1.07.jar:/Users/radhikakulkarni/.m2/repository/org/apache/logging/log4j/log4j-api/2.18.0/log4j-api-2.18.0.jar:/Users/radhikakulkarni/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-java/7.30.0/cucumber-java-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-core/7.30.0/cucumber-core-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-gherkin/7.30.0/cucumber-gherkin-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.30.0/cucumber-gherkin-messages-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/gherkin/35.1.0/gherkin-35.1.0.jar:/Users/radhikakulkarni/.m2/repository/org/assertj/assertj-core/3.27.5/assertj-core-3.27.5.jar:/Users/radhikakulkarni/.m2/repository/net/bytebuddy/byte-buddy/1.17.7/byte-buddy-1.17.7.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/messages/29.0.1/messages-29.0.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/pretty-formatter/2.3.0/pretty-formatter-2.3.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/query/14.5.0/query-14.5.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/teamcity-formatter/0.1.1/teamcity-formatter-0.1.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/testng-xml-formatter/0.6.0/testng-xml-formatter-0.6.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/tag-expressions/6.1.2/tag-expressions-6.1.2.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-expressions/18.0.1/cucumber-expressions-18.0.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-json-formatter/0.2.1/cucumber-json-formatter-0.2.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/datatable/7.30.0/datatable-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-plugin/7.30.0/cucumber-plugin-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/docstring/7.30.0/docstring-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/html-formatter/21.15.1/html-formatter-21.15.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/junit-xml-formatter/0.9.0/junit-xml-formatter-0.9.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/ci-environment/10.0.1/ci-environment-10.0.1.jar:/Users/radhikakulkarni/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-junit/7.30.0/cucumber-junit-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/radhikakulkarni/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-17.0.3.1.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Volumes/D Drive/Automation_Repo/API-BDD-Cucumber/target/surefire/surefirebooter-20251020222345455_3.jar /Volumes/D Drive/Automation_Repo/API-BDD-Cucumber/target/surefire 2025-10-20T22-23-45_405-jvmRun1 surefire-20251020222345455_1tmp surefire_0-20251020222345455_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Volumes/D Drive/Automation_Repo/API-BDD-Cucumber/target/test-classes:/Volumes/D Drive/Automation_Repo/API-BDD-Cucumber/target/classes:/Users/radhikakulkarni/.m2/repository/io/rest-assured/rest-assured/5.5.6/rest-assured-5.5.6.jar:/Users/radhikakulkarni/.m2/repository/org/apache/groovy/groovy/4.0.22/groovy-4.0.22.jar:/Users/radhikakulkarni/.m2/repository/org/apache/groovy/groovy-xml/4.0.22/groovy-xml-4.0.22.jar:/Users/radhikakulkarni/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/radhikakulkarni/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/radhikakulkarni/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/radhikakulkarni/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/radhikakulkarni/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/radhikakulkarni/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/radhikakulkarni/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/radhikakulkarni/.m2/repository/io/rest-assured/json-path/5.5.6/json-path-5.5.6.jar:/Users/radhikakulkarni/.m2/repository/org/apache/groovy/groovy-json/4.0.22/groovy-json-4.0.22.jar:/Users/radhikakulkarni/.m2/repository/io/rest-assured/rest-assured-common/5.5.6/rest-assured-common-5.5.6.jar:/Users/radhikakulkarni/.m2/repository/io/rest-assured/xml-path/5.5.6/xml-path-5.5.6.jar:/Users/radhikakulkarni/.m2/repository/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar:/Users/radhikakulkarni/.m2/repository/tools/jackson/core/jackson-databind/3.0.0/jackson-databind-3.0.0.jar:/Users/radhikakulkarni/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar:/Users/radhikakulkarni/.m2/repository/tools/jackson/core/jackson-core/3.0.0/jackson-core-3.0.0.jar:/Users/radhikakulkarni/.m2/repository/org/apache/poi/poi-ooxml/5.2.3/poi-ooxml-5.2.3.jar:/Users/radhikakulkarni/.m2/repository/org/apache/poi/poi/5.2.3/poi-5.2.3.jar:/Users/radhikakulkarni/.m2/repository/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar:/Users/radhikakulkarni/.m2/repository/com/zaxxer/SparseBitSet/1.2/SparseBitSet-1.2.jar:/Users/radhikakulkarni/.m2/repository/org/apache/poi/poi-ooxml-lite/5.2.3/poi-ooxml-lite-5.2.3.jar:/Users/radhikakulkarni/.m2/repository/org/apache/xmlbeans/xmlbeans/5.1.1/xmlbeans-5.1.1.jar:/Users/radhikakulkarni/.m2/repository/org/apache/commons/commons-compress/1.21/commons-compress-1.21.jar:/Users/radhikakulkarni/.m2/repository/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar:/Users/radhikakulkarni/.m2/repository/com/github/virtuald/curvesapi/1.07/curvesapi-1.07.jar:/Users/radhikakulkarni/.m2/repository/org/apache/logging/log4j/log4j-api/2.18.0/log4j-api-2.18.0.jar:/Users/radhikakulkarni/.m2/repository/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-java/7.30.0/cucumber-java-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-core/7.30.0/cucumber-core-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-gherkin/7.30.0/cucumber-gherkin-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.30.0/cucumber-gherkin-messages-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/gherkin/35.1.0/gherkin-35.1.0.jar:/Users/radhikakulkarni/.m2/repository/org/assertj/assertj-core/3.27.5/assertj-core-3.27.5.jar:/Users/radhikakulkarni/.m2/repository/net/bytebuddy/byte-buddy/1.17.7/byte-buddy-1.17.7.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/messages/29.0.1/messages-29.0.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/pretty-formatter/2.3.0/pretty-formatter-2.3.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/query/14.5.0/query-14.5.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/teamcity-formatter/0.1.1/teamcity-formatter-0.1.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/testng-xml-formatter/0.6.0/testng-xml-formatter-0.6.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/tag-expressions/6.1.2/tag-expressions-6.1.2.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-expressions/18.0.1/cucumber-expressions-18.0.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-json-formatter/0.2.1/cucumber-json-formatter-0.2.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/datatable/7.30.0/datatable-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-plugin/7.30.0/cucumber-plugin-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/docstring/7.30.0/docstring-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/html-formatter/21.15.1/html-formatter-21.15.1.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/junit-xml-formatter/0.9.0/junit-xml-formatter-0.9.0.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/ci-environment/10.0.1/ci-environment-10.0.1.jar:/Users/radhikakulkarni/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/radhikakulkarni/.m2/repository/io/cucumber/cucumber-junit/7.30.0/cucumber-junit-7.30.0.jar:/Users/radhikakulkarni/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/radhikakulkarni/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/radhikakulkarni"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2022-04-22"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-17.0.3.1.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Volumes/D Drive/Automation_Repo/API-BDD-Cucumber"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/Volumes/D Drive/Automation_Repo/API-BDD-Cucumber/target/surefire/surefirebooter-20251020222345455_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="17.0.3.1+2-LTS-6"/>
+    <property name="user.name" value="radhikakulkarni"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="26.0.1"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="skipTests" value="false"/>
+    <property name="localRepository" value="/Users/radhikakulkarni/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/s1/v4zwg6xj2c389v1nmc3y01bm0000gn/T/"/>
+    <property name="java.version" value="17.0.3.1"/>
+    <property name="user.dir" value="/Volumes/D Drive/Automation_Repo/API-BDD-Cucumber"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/radhikakulkarni/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.3.1+2-LTS-6"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Verify if a place is added successfully" classname="Validating Place API&apos;s" time="0.044">
+    <error message="The step &apos;Add Place Payload&apos; and 5 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;Add Place Payload&quot;)&#10;public void add_place_payload() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;User calls {string} with POST http request&quot;)&#10;public void user_calls_with_post_http_request(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;API call is successful with status code {int}&quot;)&#10;public void api_call_is_successful_with_status_code(Integer int1) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;{string} in response body is {string}&quot;)&#10;public void in_response_body_is(String string, String string2) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;{string} is extracted from the response&quot;)&#10;public void is_extracted_from_the_response(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'Add Place Payload' and 5 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("Add Place Payload")
+public void add_place_payload() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("User calls {string} with POST http request")
+public void user_calls_with_post_http_request(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("API call is successful with status code {int}")
+public void api_call_is_successful_with_status_code(Integer int1) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("{string} in response body is {string}")
+public void in_response_body_is(String string, String string2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("{string} is extracted from the response")
+public void is_extracted_from_the_response(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+  </testcase>
+</testsuite>
